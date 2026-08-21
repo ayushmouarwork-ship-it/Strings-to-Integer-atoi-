@@ -1,0 +1,2 @@
+# Strings-to-Integer-atoi-
+Implement the myAtoi(string s) function, which converts a string to a 32-bit signed integer. 
